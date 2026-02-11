@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <h1>Hostel Complaint Tracker</h1>
+
+    <div class="nav-buttons">
+      <a href="index.html">User Portal</a>
+      <a href="admin.html" class="active">Admin Panel</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <header class="admin-header">
+      <h2>Admin Dashboard</h2>
+    </header>
+
+    <!-- STATS -->
+    <section class="stats">
+
+      <div class="stat-card">
+        <h3>Total Complaints</h3>
+        <p id="totalCount">0</p>
+      </div>
+
+      <div class="stat-card pending">
+        <h3>Pending</h3>
+        <p id="pendingCount">0</p>
+      </div>
+
+      <div class="stat-card resolved">
+        <h3>Resolved</h3>
+        <p id="resolvedCount">0</p>
+      </div>
+
+      <div class="stat-card rejected">
+        <h3>Rejected</h3>
+        <p id="rejectedCount">0</p>
+      </div>
+
+    </section>
+
+    <!-- SEARCH + FILTER -->
+    <section class="toolbar">
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search by ID, name, or subject">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="filters">
+        <button onclick="filterStatus('all')">All</button>
+        <button onclick="filterStatus('pending')">Pending</button>
+        <button onclick="filterStatus('resolved')">Resolved</button>
+        <button onclick="filterStatus('rejected')">Rejected</button>
+      </div>
+    </section>
+
+    <!-- COMPLAINT LIST -->
+    <section id="complaints"></section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

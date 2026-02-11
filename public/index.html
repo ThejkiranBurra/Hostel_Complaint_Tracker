@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostel Complaints Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+  <h1>Hostel Complaint Tracker</h1>
+
+  <div class="nav-buttons">
+    <a href="index.html" class="active">User Panel</a>
+    <a href="admin.html">Admin Panel</a>
+  </div>
+</header>
+
+<!-- FORM CARD -->
+<main class="container page-center">
+
+  <section class="form-card">
+
+    <header>
+      <h2>Submit a Complaint</h2>
+      <p class="subtitle">Fill out the form below to submit your complaint</p>
+    </header>
+
+    <form id="complaintForm">
+      <div>
+        <label for="fullname">Full Name <span style="color:red">*</span></label>
+        <input type="text" id="fullname" placeholder="Enter your full name" required>
+      </div>
+
+      <div>
+        <label for="hostel">Hostel and Room Number <span style="color:red">*</span></label>
+        <input type="text" id="hostel" placeholder="Hostel Number" required>
+      </div>
+
+      <div>
+        <label for="email">Email Address <span style="color:red">*</span></label>
+        <input type="email" id="email" placeholder="your.email@example.com" required>
+      </div>
+
+      <div>
+        <label for="subject">Subject <span style="color:red">*</span></label>
+        <input type="text" id="subject" placeholder="Brief summary of your complaint" required>
+      </div>
+
+      <div>
+        <label for="description">Description <span style="color:red">*</span></label>
+        <textarea id="description" placeholder="Provide detailed information about your complaint" required></textarea>
+      </div>
+
+      <button type="submit">Submit Complaint</button>
+    </form>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
